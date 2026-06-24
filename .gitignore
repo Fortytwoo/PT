@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+recommendations*.json
+recommendations*.csv
+live_raw*.json
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo

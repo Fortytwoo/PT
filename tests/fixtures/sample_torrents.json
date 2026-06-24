@@ -1,0 +1,32 @@
+{
+  "code": 0,
+  "message": "SUCCESS",
+  "data": {
+    "data": [
+      {
+        "id": 101,
+        "name": "Official Large Old Rare",
+        "size": "100 GB",
+        "seeders": 1,
+        "createdDate": "2026-04-01T00:00:00+00:00",
+        "official": true
+      },
+      {
+        "id": 102,
+        "name": "Normal Small Old Rare",
+        "size": "1 GB",
+        "seeders": 1,
+        "createdDate": "2026-04-01T00:00:00+00:00",
+        "official": false
+      },
+      {
+        "id": 103,
+        "name": "Official Medium Warm",
+        "size": "20 GB",
+        "seeders": 5,
+        "createdDate": "2026-05-15T00:00:00+00:00",
+        "labelsNew": ["official"]
+      }
+    ]
+  }
+}

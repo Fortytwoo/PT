@@ -1,0 +1,17 @@
+services:
+  vuetorrent:
+    image: ghcr.io/vuetorrent/vuetorrent-backend:latest
+    container_name: vuetorrent
+    restart: unless-stopped
+    environment:
+      PORT: "56661"
+      QBIT_BASE: "${QBIT_BASE:-http://127.0.0.1:8080}"
+      RELEASE_TYPE: "stable"
+      UPDATE_VT_CRON: "0 * * * *"
+      VUETORRENT_PATH: "/vuetorrent"
+      LOG_REQUESTS: "false"
+    ports:
+      - "56661:56661"
+    volumes:
+      - "./data/config:/config"
+      - "./data/vuetorrent:/vuetorrent"
